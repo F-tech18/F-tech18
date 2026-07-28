@@ -75,7 +75,7 @@ I enjoy building intelligent systems that solve real-world problems and continuo
 ## 💼 Experience
 
 - 🧠 AI Intern – LearnNex (May 2025 – July 2025)  
-- 🐍 Python Intern – Zalimaa Development (Apr 2026 – May 2026)  
+   
 - 🤖 AI Engineer Intern – Codetech IT Solutions (Mar 2026 – Apr 2026)  
 
 ---
